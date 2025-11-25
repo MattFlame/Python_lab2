@@ -1,0 +1,17 @@
+Melnychenko/
+__pycache__/
+.pytest_cache/
+.vscode/
+.idea/
+*.pyc
+*.pyo
+*.pyd
+*.log
+dist/
+build/
+.DS_Store
+Thumbs.db
+.venv/
+env/
+venv/
+
